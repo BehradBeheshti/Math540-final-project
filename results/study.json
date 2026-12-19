@@ -1,0 +1,532 @@
+{
+  "selected": {
+    "original": "original",
+    "regular": "solo00_pass2",
+    "isolated": "solo45_pass6"
+  },
+  "results": {
+    "original": {
+      "frame_macro_f1": 0.7832587188186537,
+      "frame_instruments": {
+        "Piano": {
+          "true_positives": 647798,
+          "false_positives": 74671,
+          "false_negatives": 57788,
+          "actual_present": 705586,
+          "f1": 0.90724516912864
+        },
+        "Violin": {
+          "true_positives": 360401,
+          "false_positives": 187172,
+          "false_negatives": 56654,
+          "actual_present": 417055,
+          "f1": 0.7472331302844205
+        },
+        "Viola": {
+          "true_positives": 225925,
+          "false_positives": 238381,
+          "false_negatives": 62143,
+          "actual_present": 288068,
+          "f1": 0.6005656761132097
+        },
+        "Cello": {
+          "true_positives": 483557,
+          "false_positives": 108694,
+          "false_negatives": 25700,
+          "actual_present": 509257,
+          "f1": 0.877990899748345
+        }
+      },
+      "recording": {
+        "macro_f1": 0.8178571428571428,
+        "exact": 41,
+        "recordings": 53,
+        "accuracy": 0.7735849056603774,
+        "false_positives": 24,
+        "false_negatives": 0,
+        "instruments": {
+          "Piano": {
+            "true_positives": 25,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 25,
+            "f1": 1.0
+          },
+          "Violin": {
+            "true_positives": 14,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 14,
+            "f1": 0.7
+          },
+          "Viola": {
+            "true_positives": 8,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 8,
+            "f1": 0.5714285714285714
+          },
+          "Cello": {
+            "true_positives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 20,
+            "f1": 1.0
+          }
+        }
+      },
+      "solo_cello": {
+        "macro_f1": 0.25,
+        "exact": 0,
+        "recordings": 12,
+        "accuracy": 0.0,
+        "false_positives": 24,
+        "false_negatives": 0,
+        "instruments": {
+          "Piano": {
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Violin": {
+            "true_positives": 0,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Viola": {
+            "true_positives": 0,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Cello": {
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 12,
+            "f1": 1.0
+          }
+        }
+      },
+      "solo_mean_string_vote_share": [
+        0.5564576964911693,
+        0.736569064928196
+      ]
+    },
+    "solo00_pass2": {
+      "frame_macro_f1": 0.7886284489945631,
+      "frame_instruments": {
+        "Piano": {
+          "true_positives": 652930,
+          "false_positives": 78735,
+          "false_negatives": 52656,
+          "actual_present": 705586,
+          "f1": 0.9085817299831415
+        },
+        "Violin": {
+          "true_positives": 357648,
+          "false_positives": 175448,
+          "false_negatives": 59407,
+          "actual_present": 417055,
+          "f1": 0.7528234985807519
+        },
+        "Viola": {
+          "true_positives": 222654,
+          "false_positives": 216533,
+          "false_negatives": 65414,
+          "actual_present": 288068,
+          "f1": 0.6123134251397377
+        },
+        "Cello": {
+          "true_positives": 476940,
+          "false_positives": 96779,
+          "false_negatives": 32317,
+          "actual_present": 509257,
+          "f1": 0.8807951422746211
+        }
+      },
+      "recording": {
+        "macro_f1": 0.8178571428571428,
+        "exact": 41,
+        "recordings": 53,
+        "accuracy": 0.7735849056603774,
+        "false_positives": 24,
+        "false_negatives": 0,
+        "instruments": {
+          "Piano": {
+            "true_positives": 25,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 25,
+            "f1": 1.0
+          },
+          "Violin": {
+            "true_positives": 14,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 14,
+            "f1": 0.7
+          },
+          "Viola": {
+            "true_positives": 8,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 8,
+            "f1": 0.5714285714285714
+          },
+          "Cello": {
+            "true_positives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 20,
+            "f1": 1.0
+          }
+        }
+      },
+      "solo_cello": {
+        "macro_f1": 0.25,
+        "exact": 0,
+        "recordings": 12,
+        "accuracy": 0.0,
+        "false_positives": 24,
+        "false_negatives": 0,
+        "instruments": {
+          "Piano": {
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Violin": {
+            "true_positives": 0,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Viola": {
+            "true_positives": 0,
+            "false_positives": 12,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Cello": {
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 12,
+            "f1": 1.0
+          }
+        }
+      },
+      "solo_mean_string_vote_share": [
+        0.5224052105503355,
+        0.6613678063481178
+      ]
+    },
+    "solo45_pass6": {
+      "frame_macro_f1": 0.8086911536413277,
+      "frame_instruments": {
+        "Piano": {
+          "true_positives": 632654,
+          "false_positives": 52926,
+          "false_negatives": 72932,
+          "actual_present": 705586,
+          "f1": 0.909530566445701
+        },
+        "Violin": {
+          "true_positives": 345346,
+          "false_positives": 69632,
+          "false_negatives": 71709,
+          "actual_present": 417055,
+          "f1": 0.8301257281862618
+        },
+        "Viola": {
+          "true_positives": 197933,
+          "false_positives": 142966,
+          "false_negatives": 90135,
+          "actual_present": 288068,
+          "f1": 0.6293907311512369
+        },
+        "Cello": {
+          "true_positives": 457543,
+          "false_positives": 90226,
+          "false_negatives": 51714,
+          "actual_present": 509257,
+          "f1": 0.8657175887821114
+        }
+      },
+      "recording": {
+        "macro_f1": 0.9013793103448277,
+        "exact": 44,
+        "recordings": 53,
+        "accuracy": 0.8301886792452831,
+        "false_positives": 10,
+        "false_negatives": 0,
+        "instruments": {
+          "Piano": {
+            "true_positives": 25,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 25,
+            "f1": 1.0
+          },
+          "Violin": {
+            "true_positives": 14,
+            "false_positives": 1,
+            "false_negatives": 0,
+            "actual_present": 14,
+            "f1": 0.9655172413793104
+          },
+          "Viola": {
+            "true_positives": 8,
+            "false_positives": 9,
+            "false_negatives": 0,
+            "actual_present": 8,
+            "f1": 0.64
+          },
+          "Cello": {
+            "true_positives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 20,
+            "f1": 1.0
+          }
+        }
+      },
+      "solo_cello": {
+        "macro_f1": 0.25,
+        "exact": 3,
+        "recordings": 12,
+        "accuracy": 0.25,
+        "false_positives": 10,
+        "false_negatives": 0,
+        "instruments": {
+          "Piano": {
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Violin": {
+            "true_positives": 0,
+            "false_positives": 1,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Viola": {
+            "true_positives": 0,
+            "false_positives": 9,
+            "false_negatives": 0,
+            "actual_present": 0,
+            "f1": 0.0
+          },
+          "Cello": {
+            "true_positives": 12,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "actual_present": 12,
+            "f1": 1.0
+          }
+        }
+      },
+      "solo_mean_string_vote_share": [
+        0.12608991034836917,
+        0.41212410485180045
+      ]
+    }
+  },
+  "recordings": 53,
+  "frames": 1570954,
+  "applied_recording_cutoffs": [
+    0.25,
+    0.25,
+    0.35,
+    0.4
+  ],
+  "backend": "OpenVINO CPU",
+  "refinement_settings": {
+    "seed": 42,
+    "passes": 6,
+    "learning_rate": 0.0002,
+    "batch_frames": 512,
+    "ordinary_frames": 36614,
+    "solo_frames": 3680,
+    "ordinary_recordings": 231,
+    "isolated_examples": 65,
+    "original_checkpoint_epoch": 11,
+    "solo_objective_shares": [
+      0.0,
+      0.25,
+      0.45
+    ],
+    "device": "cpu",
+    "torch_version": "2.14.1+cpu"
+  },
+  "architectures": {
+    "revised": {
+      "model": "homework_wide_finefreq",
+      "seed": 42,
+      "epochs": 12,
+      "patience": 0,
+      "batch_size": 32,
+      "excerpt_protocol": false,
+      "train_frames": 7421747,
+      "validation_frames": 1482201,
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "threshold": 0.5,
+      "parameters": 224564,
+      "device": "cuda",
+      "torch_version": "2.14.1+cu130",
+      "best_epoch": 11,
+      "best_validation_f1": 0.7581959366798401,
+      "validation_loss_at_best_epoch": 0.3757949453780864,
+      "min_validation_loss": 0.3757949453780864,
+      "trained_epochs": 12,
+      "test_macro_f1": 0.7832587188186537,
+      "test_macro_f1_calibrated": 0.7572040491481158,
+      "test_frames": 1570954,
+      "validation_thresholds": [
+        0.15000000000000002,
+        0.15000000000000002,
+        0.8000000000000002,
+        0.5500000000000002
+      ]
+    },
+    "residual": {
+      "model": "residual",
+      "seed": 42,
+      "epochs": 12,
+      "patience": 0,
+      "batch_size": 32,
+      "excerpt_protocol": false,
+      "train_frames": 7421747,
+      "validation_frames": 1482201,
+      "optimizer": "Adam",
+      "learning_rate": 0.001,
+      "threshold": 0.5,
+      "parameters": 206644,
+      "device": "cuda",
+      "torch_version": "2.14.1+cu130",
+      "best_epoch": 9,
+      "best_validation_f1": 0.766528308391571,
+      "validation_loss_at_best_epoch": 0.5175186747960498,
+      "min_validation_loss": 0.4326524046641204,
+      "trained_epochs": 12,
+      "test_macro_f1": 0.8239306437079434,
+      "test_macro_f1_calibrated": 0.8258116419393864,
+      "test_frames": 1570954,
+      "validation_thresholds": [
+        0.20000000000000004,
+        0.5500000000000002,
+        0.7500000000000002,
+        0.25000000000000006
+      ]
+    }
+  },
+  "context_selection": {
+    "reference": {
+      "f1": 0.7434664471922676,
+      "p": 0.8648058530175007,
+      "vn": 0.6399243086301162,
+      "v": 0.709658526962129,
+      "c": 0.7594771001593241,
+      "exact": 34,
+      "recall": 0.8250840902328491
+    },
+    "best_candidate": {
+      "kind": "mix",
+      "width": 256,
+      "epoch": 12,
+      "f1": 0.7713321188176749,
+      "recall": 0.9218270778656006,
+      "exact": 33.0
+    },
+    "use_correction": true,
+    "n_train_frames": 1158708,
+    "n_val_frames": 1482201
+  },
+  "followup_selection": {
+    "reference": {
+      "f1": 0.7434664471922676,
+      "p": 0.8648058530175007,
+      "vn": 0.6399243086301162,
+      "v": 0.709658526962129,
+      "c": 0.7594771001593241,
+      "exact": 34,
+      "recall": 0.8250840902328491
+    },
+    "selected": {
+      "kind": "music",
+      "scope": "all",
+      "f1": 0.7704967779897606,
+      "p": 0.8774325718453427,
+      "vn": 0.6668043402443803,
+      "v": 0.7605256417364572,
+      "c": 0.7772245581328617,
+      "exact": 34.0,
+      "recall": 0.8987616896629333,
+      "eligible": true
+    }
+  },
+  "dropout": [
+    {
+      "run": "A4",
+      "seed": 42,
+      "steps": 910,
+      "epochs": 6,
+      "validation_f1": 0.7432030660757616,
+      "macro": 0.7632192288283189
+    },
+    {
+      "run": "A4",
+      "seed": 43,
+      "steps": 910,
+      "epochs": 6,
+      "validation_f1": 0.7354092576899942,
+      "macro": 0.7756425879478872
+    },
+    {
+      "run": "A4",
+      "seed": 44,
+      "steps": 910,
+      "epochs": 6,
+      "validation_f1": 0.7624689211391117,
+      "macro": 0.7709721724910893
+    },
+    {
+      "run": "A5",
+      "seed": 42,
+      "steps": 910,
+      "epochs": 6,
+      "validation_f1": 0.7314406632159489,
+      "macro": 0.7723883428168349
+    },
+    {
+      "run": "A5",
+      "seed": 43,
+      "steps": 910,
+      "epochs": 6,
+      "validation_f1": 0.7195555211485113,
+      "macro": 0.785470065334686
+    },
+    {
+      "run": "A5",
+      "seed": 44,
+      "steps": 910,
+      "epochs": 6,
+      "validation_f1": 0.7470841716716443,
+      "macro": 0.7680365197797553
+    }
+  ]
+}

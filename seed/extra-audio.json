@@ -1,0 +1,30 @@
+[
+  {
+    "path": "01_Jupiter_vn_vc/AuSep_1_vn_01_Jupiter.wav",
+    "sha256": "44f731744ead3e188d828e5b64a331081bd6a2e4703fb64587f834d979688030"
+  },
+  {
+    "path": "01_Jupiter_vn_vc/AuSep_2_vc_01_Jupiter.wav",
+    "sha256": "8fc9edbb26c6b2b3daa5e5e3ef005e68b5f03fd02d595ba3690fd5466e77f24c"
+  },
+  {
+    "path": "12_Spring_vn_vn_vc/AuSep_1_vn_12_Spring.wav",
+    "sha256": "1e5a34a0fe2a5f146edce73505b2812b420493042b0cf110893e473e4f8bc37e"
+  },
+  {
+    "path": "12_Spring_vn_vn_vc/AuSep_2_vn_12_Spring.wav",
+    "sha256": "8d8afaeb63745217b2f338e46b0ef0a64575ae904b7648f3896376253a6e5b83"
+  },
+  {
+    "path": "12_Spring_vn_vn_vc/AuSep_3_vc_12_Spring.wav",
+    "sha256": "8d0af3c7b7f7978db2ee7a73e4a32a79ed9d01bb05df6f1fa78ee1613778a509"
+  },
+  {
+    "path": "19_Pavane_cl_vn_vc/AuSep_2_vn_19_Pavane.wav",
+    "sha256": "9c7b3d36a7d057edbc97a997cb2c76430a5b0d8ea9b2488d8b51537850b5b267"
+  },
+  {
+    "path": "19_Pavane_cl_vn_vc/AuSep_3_vc_19_Pavane.wav",
+    "sha256": "27f8b462913b5e07f08ad836157a45c42427a0f76344911cc5dffff09d9e6b71"
+  }
+]
